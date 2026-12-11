@@ -1,0 +1,1 @@
+Read AGENTS.md in the repository root before doing anything else. It holds the project context, the hard rules (never invent results, label everything simulated, no secrets outside .env) and the questions to ask the user first.

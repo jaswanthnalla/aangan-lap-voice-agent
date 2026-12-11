@@ -1,0 +1,5 @@
+---
+description: Aangan Capital LAP voice-agent project context and rules
+alwaysApply: true
+---
+Read AGENTS.md in the repository root before doing anything else. It holds the project context, the hard rules (never invent results, label everything simulated, no secrets outside .env) and the questions to ask the user first.

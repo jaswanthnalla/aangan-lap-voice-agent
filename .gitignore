@@ -1,0 +1,17 @@
+# secrets
+.env
+*.key
+
+# generated reports may embed model output and config; keep the repo clean
+reports/*/
+!reports/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db
